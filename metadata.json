@@ -1,0 +1,6 @@
+{
+  "name": "Atta High School, Atta Ikeduru",
+  "description": "Official school website for Atta High School, Atta Ikeduru (popularly known as Atta High Secondary School, Atta Ikeduru), an Anglican co-educational secondary school established in 1965 admitting students from JSS 1 to SS 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
