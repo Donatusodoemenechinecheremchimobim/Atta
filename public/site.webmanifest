@@ -1,0 +1,24 @@
+{
+  "name": "Atta High School, Atta Ikeduru",
+  "short_name": "Atta High School",
+  "description": "WAEC & NECO certified Anglican co-educational secondary school in Atta, Ikeduru, Imo State, Nigeria (Est. 1965), admitting boys and girls from JSS 1 to SS 3.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FAFAF8",
+  "theme_color": "#14452F",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
